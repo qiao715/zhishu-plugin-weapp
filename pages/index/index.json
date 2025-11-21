@@ -1,0 +1,10 @@
+{
+  "usingComponents": {
+    "zsBanner": "/zsComponents/banner/banner",
+    "zsVideo": "/zsComponents/video/video",
+    "zsFullScreen": "/zsComponents/fullScreen/fullScreen",
+    "zsInsertScreen": "/zsComponents/insertScreen/insertScreen",
+    "zsIncentiveVideo": "/zsComponents/incentiveVideo/incentiveVideo",
+    "zsFloatingIcon": "/zsComponents/floatingIcon/floatingIcon"
+  }
+}

@@ -1,0 +1,7 @@
+<block wx:if="{{openId}}">
+  <plugin-videoAd action="{{nextAction}}" bindchange="handleChange" adCode="{{adCode}}" mediaCode="{{mediaCode}}" openId="{{openId}}" width="{{width}}" bindvideoCallBack="videoCallBack">
+    <block wx:if="{{unitId}}">
+      <ad-custom unit-id="{{unitId}}" bindload="adLoad" binderror="adError" bindclose="adClose" />
+    </block>
+  </plugin-videoAd>
+</block>

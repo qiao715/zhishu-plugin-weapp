@@ -1,0 +1,7 @@
+<block wx:if="{{openId}}">
+  <plugin-floatingIcon action="{{nextAction}}" bindchange="handleChange" adCode="{{adCode}}" mediaCode="{{mediaCode}}" openId="{{openId}}" topDis="{{topDis}}" leftDis="{{leftDis}}" zindexNum="{{zindexNum}}" bindiconCallBack="iconCallBack">
+    <block wx:if="{{unitId}}">
+      <ad-custom unit-id="{{unitId}}" bindload="adLoad" binderror="adError" bindclose="adClose" />
+    </block>
+  </plugin-floatingIcon>
+</block>

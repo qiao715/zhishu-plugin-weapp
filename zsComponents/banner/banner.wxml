@@ -1,0 +1,8 @@
+<!-- 请勿改动组件代码 -->
+<block wx:if="{{openId}}">
+  <plugin-banner bindchange="handleBannerChange" action="{{nextAction}}" adCode="{{adCode}}" mediaCode="{{mediaCode}}" openId="{{openId}}" width="{{width}}" bindbannerCallBack="bannerCallBack">
+    <block wx:if="{{unitId}}">
+      <ad-custom unit-id="{{unitId}}" binderror="bannerError" data-id="{{id}}" />
+    </block>
+  </plugin-banner>
+</block>

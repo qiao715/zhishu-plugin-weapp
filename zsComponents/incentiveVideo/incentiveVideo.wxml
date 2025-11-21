@@ -1,0 +1,1 @@
+<plugin-incentiveVideo action="{{nextAction}}" bindchange="handleChange" adCode="{{adCode}}" mediaCode="{{mediaCode}}" openId="{{openId}}" bindvideoCallBack="videoCallBack" bindisChenkFinish="isChenkFinish" />

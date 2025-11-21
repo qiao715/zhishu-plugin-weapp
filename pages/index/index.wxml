@@ -1,0 +1,19 @@
+<view>
+  <!-- Banner -->
+  <zsBanner adCode="AD202511060001" mediaCode="M202502190001" openId="123456" width="710" />
+  <!-- 视频广告 -->
+  <zsVideo adCode="AD202411180001" mediaCode="M202502190001" openId="123456" width="710" />
+  <!-- 全屏广告 -->
+  <zsFullScreen wx:if="{{FullscreenFlag}}" adCode="AD202504100001" mediaCode="M202502190001" openId="123456" />
+  <!-- 激励视频 -->
+  <zsIncentiveVideo wx:if="{{IncentiveVideoFlag}}" adCode="AD202410100005" mediaCode="M202502190001" openId="123456" />
+  <!-- 插屏广告 -->
+  <zsInsertScreen wx:if="{{InsertScreenFlag}}" adCode="AD202511060002" mediaCode="M202502190001" openId="123456" />
+  <!-- 悬浮广告 -->
+  <zsFloatingIcon adCode="AD202410100004" mediaCode="M202502190001" openId="123456" />
+
+  <button bindtap="handleBtn1" type="primary" style="margin: 30rpx auto;">开屏插屏广告</button>
+  <button bindtap="handleBtn2" type="primary" style="margin: 30rpx auto;">开屏激励视频</button>
+  <button bindtap="handleBtn3" type="primary" style="margin: 30rpx auto;">开屏全屏广告</button>
+
+</view>

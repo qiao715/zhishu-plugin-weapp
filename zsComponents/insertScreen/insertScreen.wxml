@@ -1,0 +1,3 @@
+<block wx:if="{{openId}}">
+  <plugin-insertScreen action="{{nextAction}}" bindchange="handleChange" id="insertScreen" adCode="{{adCode}}" mediaCode="{{mediaCode}}" openId="{{openId}}"    bindload="insertScreenLoad" bindinsertScreenCallBack="insertScreenCallBack" />
+</block>

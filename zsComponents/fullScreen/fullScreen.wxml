@@ -1,0 +1,5 @@
+<plugin-fullScreen action="{{nextAction}}" bindchange="handleChange" bindload="openFull" adCode="{{adCode}}" mediaCode="{{mediaCode}}" openId="{{openId}}" bindfullScreenCallBack="fullScreenCallBack">
+  <block wx:if="{{unitId}}">
+    <ad-custom ad-intervals="{{30}}" style="height: 100vh;" unit-id="{{unitId}}" bindload="adLoad" binderror="adError" bindclose="adClose" />
+  </block>
+</plugin-fullScreen>
